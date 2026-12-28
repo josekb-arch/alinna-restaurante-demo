@@ -58,6 +58,10 @@ button {
   margin-inline: auto;
 }
 
+section[id] {
+  scroll-margin-top: 92px;
+}
+
 .section-space {
   margin-top: clamp(32px, 4.5vw, 56px);
 }
