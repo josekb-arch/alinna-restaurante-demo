@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alinna Restaurante — Alta Gastronomía Española en Col. Nápoles, CDMX</title>
+  <meta name="description" content="Alinna Restaurante en Vermont 29, Col. Nápoles, CDMX. Alta gastronomía española contemporánea de raíz castellana con técnica vasco-francesa por el Chef Pablo Palomo de Castro y la Sommelier Elizabeth Cruz." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Alinna Restaurante",
+    "servesCuisine": ["Spanish", "Contemporary Spanish"],
+    "telephone": "+52-55-9836-8905",
+    "email": "contacto@alinna.com.mx",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Vermont 29, Col. Nápoles (dentro de The Hive Hotel)",
+      "addressLocality": "Benito Juárez, Ciudad de México",
+      "addressRegion": "CDMX",
+      "postalCode": "03810",
+      "addressCountry": "MX"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "13:00", "closes": "23:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Sunday"], "opens": "13:00", "closes": "19:00" }
+    ],
+    "sameAs": [
+      "https://www.instagram.com/alinna.rest/",
+      "https://www.opentable.com.mx/r/alinna-restaurante-ciudad-de-mexico"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Announcement Pill (Douze signature) -->
+  <div class="announcement-wrap">
+    <div class="announcement-bar">
+      <span>VERMONT 29, COL. NÁPOLES, CDMX</span>
+      <span class="dot-sep" aria-hidden="true">·</span>
+      <span>MAR–SÁB 13:00–23:00 · DOM 13:00–19:00</span>
+      <span class="dot-sep hide-sm" aria-hidden="true">·</span>
+      <span class="hide-sm">4.9★ EN GOOGLE (355 RESEÑAS)</span>
+    </div>
+  </div>
+
+  <!-- Floating Sticky Header (Douze signature) -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-pill">
+      <nav class="nav-group nav-left" aria-label="Navegación principal">
+        <a href="#carta-3d" class="nav-link">LA CARTA 3D</a>
+        <a href="#platos" class="nav-link">PLATOS</a>
+        <a href="#historia" class="nav-link">HISTORIA</a>
+        <a href="#cava" class="nav-link">LA CAVA</a>
+      </nav>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileDrawer">
+        <span></span><span></span><span></span>
+      </button>
+
+      <a href="#inicio" class="brand-logo" aria-label="Alinna Restaurante inicio">ALINNA</a>
+
+      <div class="nav-group nav-right">
+        <a href="#eventos" class="nav-link">EVENTOS</a>
+        <a href="#visitanos" class="nav-link">UBICACIÓN</a>
+        <a href="https://www.opentable.com.mx/r/alinna-restaurante-ciudad-de-mexico" target="_blank" rel="noopener noreferrer" class="btn-hex btn-hex--sm">RESERVAR</a>
+      </div>
+
+      <a href="https://www.opentable.com.mx/r/alinna-restaurante-ciudad-de-mexico" target="_blank" rel="noopener noreferrer" class="mobile-reserve-link">RESERVAR</a>
+    </div>
+  </header>
+
+  <!-- Mobile Slide Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer__backdrop" id="mobileDrawerBackdrop"></div>
+    <div class="mobile-drawer__panel">
+      <div class="mobile-drawer__top">
+        <span class="brand-logo">ALINNA</span>
+        <button class="drawer-close" id="mobileDrawerClose" aria-label="Cerrar menú">✕</button>
+      </div>
+      <nav class="mobile-drawer__links">
+        <a href="#carta-3d" class="drawer-link">La Carta en 3D</a>
+        <a href="#platos" class="drawer-link">Platos Insignia</a>
+        <a href="#historia" class="drawer-link">Nuestra Historia</a>
+        <a href="#cava" class="drawer-link">La Cava</a>
+        <a href="#eventos" class="drawer-link">Eventos Privados</a>
+        <a href="#visitanos" class="drawer-link">Ubicación y Horarios</a>
+      </nav>
+      <div class="mobile-drawer__footer">
+        <a href="https://www.opentable.com.mx/r/alinna-restaurante-ciudad-de-mexico" target="_blank" rel="noopener noreferrer" class="btn-hex btn-hex--full">RESERVAR EN OPENTABLE</a>
+        <p class="drawer-meta">Vermont 29, Col. Nápoles · Tel. 55 9836 8905</p>
+      </div>
+    </div>
+  </div>
+
+  <main id="inicio">
+    <!-- Hero Rounded Editorial Card (Douze signature) -->
+    <section class="page-pad hero-section">
+      <div class="hero-card">
+        <img src="./assets/hero-mesa.webp" alt="Mesa vestida en Alinna Restaurante con lino bordado, copas de vino y cubertería dorada" class="hero-bg" fetchpriority="high" />
+        <div class="hero-scrim"></div>
+        <div class="hero-content">
+          <div class="hero-copy">
+            <p class="hero-eyebrow">COL. NÁPOLES · CIUDAD DE MÉXICO</p>
+            <h1 class="hero-title">
+              <em>Alta cocina española:</em><br />
+              raíz castellana,<br />
+              técnica vasco-francesa.
+            </h1>
+          </div>
+          <div class="hero-actions">
+            <a href="#carta-3d" class="btn-hex" id="heroOpen3dBtn">EXPLORAR LA CARTA 3D</a>
+            <a href="https://www.opentable.com.mx/r/alinna-restaurante-ciudad-de-mexico" target="_blank" rel="noopener noreferrer" class="btn-hex btn-hex--light">RESERVAR MESA</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Marquee Ticker -->
+    <section class="marquee-strip" aria-label="Atributos de Alinna">
+      <div class="marquee-track">
+        <span>RAÍZ CASTELLANA</span><span class="m-dot"></span>
+        <span>TÉCNICA VASCO-FRANCESA</span><span class="m-dot"></span>
+        <span>+100 ETIQUETAS EN CAVA</span><span class="m-dot"></span>
+        <span>6 IMPORTACIONES EXCLUSIVAS</span><span class="m-dot"></span>
+        <span>4.9★ EN GOOGLE · 355 RESEÑAS</span><span class="m-dot"></span>
+        <span>4.7★ EN OPENTABLE</span><span class="m-dot"></span>
+        <span>THE HIVE HOTEL · COL. NÁPOLES</span><span class="m-dot"></span>
+        <!-- Duplicate for seamless loop -->
+        <span>RAÍZ CASTELLANA</span><span class="m-dot"></span>
+        <span>TÉCNICA VASCO-FRANCESA</span><span class="m-dot"></span>
+        <span>+100 ETIQUETAS EN CAVA</span><span class="m-dot"></span>
+        <span>6 IMPORTACIONES EXCLUSIVAS</span><span class="m-dot"></span>
+        <span>4.9★ EN GOOGLE · 355 RESEÑAS</span><span class="m-dot"></span>
+        <span>4.7★ EN OPENTABLE</span><span class="m-dot"></span>
+        <span>THE HIVE HOTEL · COL. NÁPOLES</span><span class="m-dot"></span>
+      </div>
+    </section>
+
+    <!-- Signature Dishes (Douze "Our spritzes" 3-card showcase with 3D tilt) -->
+    <section id="platos" class="page-pad section-space">
+      <div class="section-head">
+        <h2 class="editorial-underline">Platos insignia</h2>
+        <p class="section-kicker">COCINA DE FONDO, PRODUCTO Y PRECISIÓN POR EL CHEF PABLO PALOMO DE CASTRO</p>
+      </div>
+
+      <div class="trio-grid">
+        <article class="dish-card" data-tilt>
+          <span class="dish-badge">MAR &amp; TIERRA</span>
+          <h3 class="dish-title">Robalo de<br />Ensenada</h3>
+          <p class="dish-sub">EN SALSA FINA DE CHAMPAGNE</p>
+          <div class="dish-media">
+            <img src="./assets/robalo-champagne.webp" alt="Robalo de Ensenada en salsa fina de Champagne en Alinna Restaurante" loading="lazy" />
+          </div>
+          <button type="button" class="btn-hex dish-cta" data-open-spread="3">VER EN LA CARTA 3D</button>
+        </article>
+
+        <article class="dish-card" data-tilt>
+          <span class="dish-badge">CLÁSICO DE LA CASA</span>
+          <h3 class="dish-title">Solomillo<br />Rossini</h3>
+          <p class="dish-sub">FONDOS LENTOS Y TÉCNICA FRANCESA</p>
+          <div class="dish-media">
+            <img src="./assets/solomillo-rossini.webp" alt="Solomillo Rossini emplatado en Alinna Restaurante" loading="lazy" />
+          </div>
+          <button type="button" class="btn-hex dish-cta" data-open-spread="3">VER EN LA CARTA 3D</button>
+        </article>
+
+        <article class="dish-card" data-tilt>
+          <span class="dish-badge">CUCHARA &amp; FONDOS</span>
+          <h3 class="dish-title">Canelones de<br />Rabo de Toro</h3>
+          <p class="dish-sub">CON SALSA DE TRUFA BLANCA</p>
+          <div class="dish-media">
+            <img src="./assets/canelon-rabo.webp" alt="Canelones de rabo de toro con salsa de trufa blanca" loading="lazy" />
+          </div>
+          <button type="button" class="btn-hex dish-cta" data-open-spread="2">VER EN LA CARTA 3D</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- CENTERPIECE: Interactive 3D Menu Book ("La Carta en 3D") -->
+    <section id="carta-3d" class="page-pad section-space">
+      <div class="menu3d-shell">
+        <div class="menu3d-header">
+          <p class="eyebrow">EXPERIENCIA INTERACTIVA · HOJEA NUESTRA CARTA</p>
+          <h2 class="editorial-underline">La Carta en 3D</h2>
+          <p class="menu3d-hint">Haz clic en las páginas, usa las pestañas o desliza para girar la carta en tres dimensiones.</p>
+
+          <!-- Chapter Pills -->
+          <div class="chapter-tabs" role="tablist" aria-label="Capítulos de la carta">
+            <button type="button" class="chapter-tab is-active" data-spread="0" role="tab" aria-selected="true">Portada</button>
+            <button type="button" class="chapter-tab" data-spread="1" role="tab" aria-selected="false">I · Pintxos</button>
+            <button type="button" class="chapter-tab" data-spread="2" role="tab" aria-selected="false">II · Cuchara &amp; Arroces</button>
+            <button type="button" class="chapter-tab" data-spread="3" role="tab" aria-selected="false">III · Mar &amp; Tierra</button>
+            <button type="button" class="chapter-tab" data-spread="4" role="tab" aria-selected="false">IV · Postres &amp; Cava</button>
+          </div>
+        </div>
+
+        <!-- 3D Book Stage -->
+        <div class="book-stage" id="bookStage">
+          <div class="book-3d is-closed" id="book3d" data-spread="0">
+            <!-- Base back cover (visible behind last page) -->
+            <div class="book-base-right">
+              <div class="page-inner page-inner--cava">
+                <div class="page-folio">
+                  <span>IV · LA CAVA</span>
+                  <span>08</span>
+                </div>
+                <h3 class="page-title">La Cava de <em>Alinna</em></h3>
+                <p class="page-lead">Curada por la Sommelier Elizabeth Cruz con más de 100 referencias españolas y francesas.</p>
+                <div class="menu-list">
+                  <div class="menu-item">
+                    <h4>Más de 100 etiquetas seleccionadas</h4>
+                    <p>Denominaciones clásicas y pequeños productores de España y Francia pensados para acompañar fondos largos.</p>
+                  </div>
+                  <div class="menu-item">
+                    <h4>6 importaciones exclusivas</h4>
+                    <p>Etiquetas españolas traídas directamente por Alinna, imposibles de encontrar en otra mesa de la ciudad.</p>
+                  </div>
+                  <div class="menu-item">
+                    <h4>Etiquetas destacadas</h4>
+                    <p>Crush Rosé · Tempranillo 912 de Altitud · Compartir.</p>
+                  </div>
+                </div>
+                <div class="page-cta-wrap">
+                  <a href="https://www.opentable.com.mx/r/alinna-restaurante-ciudad-de-mexico" target="_blank" rel="noopener noreferrer" class="btn-hex btn-hex--sm">RESERVAR EN OPENTABLE</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- SHEET 4 (Mar & Tierra list <-> Postres photo + list) -->
+            <div class="sheet" data-sheet="3" style="--z: 1;">
+              <div class="face face-front">
+                <div class="page-inner">
+                  <div class="page-folio">
+                    <span>III · MAR &amp; TIERRA</span>
+                    <span>06</span>
+                  </div>
+                  <h3 class="page-title">Mar &amp; <em>Tierra</em></h3>
+                  <div class="menu-list">
+                    <div class="menu-item">
+                      <h4>Pescado con ajo confitado</h4>
+                      <p>Preparado al momento a la donostiarra o meunière.</p>
+                    </div>
+                    <div class="menu-item">
+                      <h4>Robalo de Ensenada</h4>
+                      <p>En salsa fina de Champagne.</p>
+                    </div>
+                    <div class="menu-item">
+                      <h4>Magret de pato</h4>
+                      <p>Con salsa aterciopelada de foie gras.</p>
+                    </div>
+                    <div class="menu-item">
+                      <h4>Solomillo Rossini</h4>
+                      <p>Corte sellado con reducción clásica y foie.</p>
+                    </div>
+                    <div class="menu-item">
+                      <h4>Solomillo de wagyu</h4>
+                      <p>Con salsa fina de mostazas sobre papas paja.</p>
+                    </div>
+                  </div>
+                  <span class="page-turn-cue">Clic para pasar →</span>
+                </div>
+              </div>
+              <div class="face face-back">
+                <div class="page-inner page-inner--photo">
+                  <div class="page-folio">
+                    <span>IV · POSTRES DE LA CASA</span>
+                    <span>07</span>
+                  </div>
+                  <div class="page-photo-frame">
+                    <img src="./assets/torrija.webp" alt="Torrija caramelizada de Alinna Restaurante" loading="lazy" />
+                  </div>
+                  <h3 class="page-title page-title--sm">Postres de <em>la Casa</em></h3>
+                  <div class="menu-list menu-list--compact">
+                    <div class="menu-item">
+                      <h4>Torrija caramelizada con pieles de limón</h4>
+                    </div>
+                    <div class="menu-item">
+                      <h4>Soufflé de chocolate en cocotte</h4>
+                    </div>
+                    <div class="menu-item">
+                      <h4>Tarta fina de manzana</h4>
+                    </div>
+                  </div>
+                  <span class="page-turn-cue page-turn-cue--left">← Volver</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- SHEET 3 (Cuchara & Arroces list <-> Mar & Tierra photo) -->
+            <div class="sheet" data-sheet="2" style="--z: 2;">
+              <div class="face face-front">
+                <div class="page-inner">
+                  <div class="page-folio">
+                    <span>II · CUCHARA &amp; ARROCES</span>
+                    <span>04</span>
+                  </div>
+                  <h3 class="page-title">Cuchara &amp; <em>Arroces</em></h3>
+                  <div class="menu-list menu-list--compact">
+                    <div class="menu-item">
+                      <h4>Lentejas con pato y foie gras</h4>
+                      <p>Guiso castellano elevado con confit y foie.</p>
+                    </div>
+                    <div class="menu-item">
+                      <h4>Garbanzos con conejo</h4>
+                      <p>Cocción pausada de receta tradicional.</p>
+                    </div>
+                    <div class="menu-item">
+                      <h4>Callos a la madrileña</h4>
+                      <p>Melosos, aromáticos y de profundo fondo.</p>
+                    </div>
+                    <div class="menu-item">
+                      <h4>Alubias blancas con chorizo ibérico</h4>
+                    </div>
+                    <div class="menu-item">
+                      <h4>Canelones de rabo de toro</h4>
+                      <p>Con salsa de trufa blanca.</p>
+                    </div>
+                    <div class="menu-item">
+                      <h4>Arroz con cordero</h4>
+                      <p>Terminado en cazuela al punto exacto.</p>
+                    </div>
+                  </div>
+                  <span class="page-turn-cue">Clic para pasar →</span>
+                </div>
+              </div>
+              <div class="face face-back">
+                <div class="page-inner page-inner--photo">
+                  <div class="page-folio">
+                    <span>III · TÉCNICA VASCO-FRANCESA</span>
+                    <span>05</span>
+                  </div>
+                  <div class="page-photo-frame page-photo-frame--tall">
+                    <img src="./assets/chef-plateo.webp" alt="Chef Pablo Palomo de Castro salseando un magret de pato en Alinna" loading="lazy" />
+                  </div>
+                  <p class="photo-caption">Salsas montadas al minuto, fondos reducidos y producto de mar y tierra tratado con precisión.</p>
+                  <span class="page-turn-cue page-turn-cue--left">← Volver</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- SHEET 2 (Pintxos list <-> Cuchara photo) -->
+            <div class="sheet" data-sheet="1" style="--z: 3;">
+              <div class="face face-front">
+                <div class="page-inner">
+                  <div class="page-folio">
+                    <span>I · PARA COMPARTIR &amp; PINTXOS</span>
+                    <span>02</span>
+                  </div>
+                  <h3 class="page-title">Para Compartir &amp; <em>Pintxos</em></h3>
+                  <div class="menu-list">
+                    <div class="menu-item">
+                      <h4>La Gilda de Alinna</h4>
+                      <p>El bocado donostiarra insignia para abrir el apetito.</p>
+                    </div>
+                    <div class="menu-item">
+                      <h4>Pintxo de boquerón fresco</h4>
+                      <p>Sobre pan crujiente y matices cítricos y herbales.</p>
+                    </div>
+                    <div class="menu-item">
+                      <h4>Carpaccio de picaña madurada</h4>
+                      <p>Láminas finas de sabor profundo para compartir al centro.</p>
+                    </div>
+                    <div class="menu-item">
+                      <h4>Hogaza de masa madre</h4>
+                      <p>Servida tibia con mantequilla de ajo rostizado.</p>
+                    </div>
+                  </div>
+                  <p class="menu-footnote">Sugerencia de la cava: iniciar con Crush Rosé o una copa de blanco español.</p>
+                  <span class="page-turn-cue">Clic para pasar →</span>
+                </div>
+              </div>
+              <div class="face face-back">
+                <div class="page-inner page-inner--photo">
+                  <div class="page-folio">
+                    <span>II · RAÍZ CASTELLANA</span>
+                    <span>03</span>
+                  </div>
+                  <div class="page-photo-frame page-photo-frame--tall">
+                    <img src="./assets/arroz-cordero.webp" alt="Arroz con cordero servido en cazuela de hierro en Alinna" loading="lazy" />
+                  </div>
+                  <p class="photo-caption">De Valladolid a la Nápoles: guisos de cuchara, legumbres nobles y arroces de memoria familiar.</p>
+                  <span class="page-turn-cue page-turn-cue--left">← Volver</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- SHEET 1 (Front Cover <-> Pintxos photo) -->
+            <div class="sheet" data-sheet="0" style="--z: 4;">
+              <div class="face face-front face-cover">
+                <div class="cover-spine"></div>
+                <div class="cover-border">
+                  <span class="cover-eyebrow">VERMONT 29 · COL. NÁPOLES · CDMX</span>
+                  <div class="cover-center">
+                    <span class="cover-monogram">A</span>
+                    <h3 class="cover-brand">ALINNA</h3>
+                    <p class="cover-sub">LA CARTA · ALTA GASTRONOMÍA ESPAÑOLA</p>
+                  </div>
+                  <div class="cover-bottom">
+                    <span>CHEF PABLO PALOMO DE CASTRO</span>
+                    <span>SOMMELIER ELIZABETH CRUZ</span>
+                    <span class="cover-open-pill">ABRIR LA CARTA →</span>
+                  </div>
+                </div>
+              </div>
+              <div class="face face-back">
+                <div class="page-inner page-inner--photo">
+                  <div class="page-folio">
+                    <span>I · APERITIVO &amp; PINTXOS</span>
+                    <span>01</span>
+                  </div>
+                  <div class="page-photo-frame page-photo-frame--tall">
+                    <img src="./assets/pintxo-boqueron.webp" alt="Pintxo de boquerón fresco en Alinna Restaurante" loading="lazy" />
+                  </div>
+                  <p class="photo-caption">Cada comida comienza al centro de la mesa con pintxos frescos, pan de masa madre y una copa bien servida.</p>
+                  <span class="page-turn-cue page-turn-cue--left">← Cerrar portada</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3D Book Controls -->
+        <div class="book-controls">
+          <button type="button" class="btn-hex btn-hex--outline" id="bookPrev" aria-label="Página anterior" disabled>← ANTERIOR</button>
+          <span class="book-counter" id="bookCounter">PORTADA · 0 / 4</span>
+          <button type="button" class="btn-hex" id="bookNext" aria-label="Página siguiente">SIGUIENTE →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-Column Editorial Philosophy Card (Douze signature) -->
+    <section id="historia" class="page-pad section-space">
+      <div class="linen-panel">
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <div class="pillar-img">
+              <img src="./assets/mesa-tapas.webp" alt="Mesa con entrantes españoles, masa madre y vino blanco en Alinna" loading="lazy" />
+            </div>
+            <h3>Raíz castellana<br />contemporánea</h3>
+            <p>NACIDO EN OCTUBRE DE 2025 COMO EVOLUCIÓN DE ALINNA CATERING &amp; EVENTS (2020), HONRANDO LA COCINA ESPAÑOLA CON PRECISIÓN ACTUAL.</p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-img">
+              <img src="./assets/cava-elizabeth.webp" alt="Sommelier Elizabeth Cruz en la cava de vinos de Alinna Restaurante" loading="lazy" />
+            </div>
+            <h3>Una cava curada<br />con voz propia</h3>
+            <p>MÁS DE 100 ETIQUETAS ESPAÑOLAS Y FRANCESAS Y 6 IMPORTACIONES EXCLUSIVAS SELECCIONADAS POR LA SOMMELIER ELIZABETH CRUZ.</p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-img">
+              <img src="./assets/equipo-alinna.webp" alt="Chef Pablo Palomo de Castro y Sommelier Elizabeth Cruz en Alinna Restaurante" loading="lazy" />
+            </div>
+            <h3>Hospitalidad íntima<br />en la Nápoles</h3>
+            <p>DENTRO DE THE HIVE HOTEL, A UNA CUADRA DE INSURGENTES SUR Y A TRES CALLES DEL WTC. 4.9★ EN GOOGLE CON 355 RESEÑAS.</p>
+          </article>
+        </div>
+
+        <div class="panel-cta-center">
+          <a href="https://www.opentable.com.mx/r/alinna-restaurante-ciudad-de-mexico" target="_blank" rel="noopener noreferrer" class="btn-hex">RESERVAR EN OPENTABLE</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Press Recognition Bar (Douze VOGUE / BAZAAR signature) -->
+    <section class="page-pad press-section" aria-label="Reconocimiento en prensa">
+      <p class="press-kicker">DESTACADO EN LA PRENSA GASTRONÓMICA</p>
+      <div class="press-logos">
+        <span class="press-word press-fw">FOOD &amp; WINE <em>en Español</em></span>
+        <span class="press-word press-mb">MARCO BETETA</span>
+        <span class="press-word press-gl">GASTROLAB</span>
+        <span class="press-word press-nd">NACIÓN DIGITAL</span>
+      </div>
+    </section>
+
+    <!-- Split Editorial Card: La Cava & El Chef (Douze "100% natural" split signature) -->
+    <section id="cava" class="page-pad section-space">
+      <div class="split-card">
+        <div class="split-media">
+          <img src="./assets/chef-pablo.webp" alt="Chef vallisoletano Pablo Palomo de Castro en la cocina de Alinna" loading="lazy" />
+        </div>
+        <div class="split-body">
+          <p class="eyebrow">EL EQUIPO &amp; LA CAVA</p>
+          <h2 class="split-title">De Valladolid<br /><em>a la Nápoles</em></h2>
+
+          <ul class="dot-list">
+            <li><span class="dot-bullet"></span>CHEF PABLO PALOMO DE CASTRO: RAÍZ CASTELLANA Y TÉCNICA VASCO-FRANCESA</li>
+            <li><span class="dot-bullet"></span>SOMMELIER ELIZABETH CRUZ: MARIDAJE PERSONALIZADO EN CADA SERVICIO</li>
+            <li><span class="dot-bullet"></span>+100 REFERENCIAS EN CAVA Y 6 ETIQUETAS ESPAÑOLAS EXCLUSIVAS</li>
+            <li><span class="dot-bullet"></span>CRUSH ROSÉ, TEMPRANILLO 912 DE ALTITUD Y COMPARTIR EN EXCLUSIVA</li>
+          </ul>
+
+          <div class="split-actions">
+            <a href="#carta-3d" class="btn-hex" data-open-spread="4">EXPLORAR LA CAVA EN 3D</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Split Editorial Card: Eventos Privados (Reversed) -->
+    <section id="eventos" class="page-pad section-space">
+      <div class="split-card split-card--reverse">
+        <div class="split-body">
+          <p class="eyebrow">ALINNA CATERING &amp; EVENTS · DESDE 2020</p>
+          <h2 class="split-title">Eventos privados<br /><em>&amp; petit comité</em></h2>
+
+          <ul class="dot-list">
+            <li><span class="dot-bullet"></span>MESAS PRIVADAS EN PETIT COMITÉ DESDE 6 PERSONAS EN EL RESTAURANTE</li>
+            <li><span class="dot-bullet"></span>EVENTOS Y CATERING EN VENUES DE CDMX HASTA 120 INVITADOS</li>
+            <li><span class="dot-bullet"></span>MENÚS A MEDIDA Y SELECCIÓN DE CAVA CON ELIZABETH CRUZ</li>
+            <li><span class="dot-bullet"></span>CONTACTO DIRECTO: CONTACTO@ALINNA.COM.MX · TEL. 55 4344 7312</li>
+          </ul>
+
+          <div class="split-actions">
+            <a href="mailto:contacto@alinna.com.mx?subject=Consulta%20de%20Evento%20Privado%20-%20Alinna%20Restaurante" class="btn-hex">COTIZAR EVENTO</a>
+            <a href="tel:+525543447312" class="btn-hex btn-hex--outline">55 4344 7312</a>
+          </div>
+        </div>
+        <div class="split-media">
+          <img src="./assets/pintxo-queso.webp" alt="Bocado artesanal de Alinna Restaurante con copa de vino" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit & Hours Section -->
+    <section id="visitanos" class="page-pad section-space">
+      <div class="visit-card">
+        <div class="visit-col">
+          <p class="eyebrow">VISÍTANOS EN COL. NÁPOLES</p>
+          <h2 class="visit-title">Te esperamos<br /><em>en nuestra mesa</em></h2>
+          <p class="visit-address">
+            <strong>Vermont 29, Col. Nápoles</strong><br />
+            Benito Juárez, 03810 Ciudad de México, CDMX<br />
+            Dentro de The Hive Hotel · A 1 cuadra de Insurgentes Sur y 3 calles del WTC.
+          </p>
+          <div class="visit-actions">
+            <a href="https://www.opentable.com.mx/r/alinna-restaurante-ciudad-de-mexico" target="_blank" rel="noopener noreferrer" class="btn-hex">RESERVAR EN OPENTABLE</a>
+            <a href="https://wa.me/525531144443" target="_blank" rel="noopener noreferrer" class="btn-hex btn-hex--outline">WHATSAPP 55 3114 4443</a>
+          </div>
+        </div>
+
+        <div class="visit-col visit-details">
+          <div class="info-block">
+            <span class="info-label">HORARIOS</span>
+            <p>Martes a Sábado: 13:00 – 23:00</p>
+            <p>Domingo: 13:00 – 19:00</p>
+            <p class="muted">Lunes: Cerrado</p>
+          </div>
+          <div class="info-block">
+            <span class="info-label">TELÉFONOS</span>
+            <p>Restaurante: <a href="tel:+525598368905">55 9836 8905</a></p>
+            <p>WhatsApp / Cel: <a href="https://wa.me/525531144443" target="_blank" rel="noopener noreferrer">55 3114 4443</a></p>
+            <p>Eventos Privados: <a href="tel:+525543447312">55 4344 7312</a></p>
+          </div>
+          <div class="info-block">
+            <span class="info-label">REDES &amp; CORREO</span>
+            <p>Instagram: <a href="https://www.instagram.com/alinna.rest/" target="_blank" rel="noopener noreferrer">@alinna.rest</a></p>
+            <p>Eventos: <a href="mailto:contacto@alinna.com.mx">contacto@alinna.com.mx</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Dark Espresso Rounded Footer -->
+  <footer class="page-pad footer-wrap">
+    <div class="site-footer">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="brand-logo brand-logo--light">ALINNA</span>
+          <p>Alta gastronomía española contemporánea de raíz castellana con técnica vasco-francesa en el corazón de la Col. Nápoles, CDMX.</p>
+        </div>
+        <div class="footer-links">
+          <div>
+            <span class="footer-heading">NAVEGACIÓN</span>
+            <a href="#carta-3d">La Carta en 3D</a>
+            <a href="#platos">Platos Insignia</a>
+            <a href="#historia">Nuestra Historia</a>
+            <a href="#cava">La Cava</a>
+            <a href="#eventos">Eventos Privados</a>
+          </div>
+          <div>
+            <span class="footer-heading">RESERVAS &amp; CONTACTO</span>
+            <a href="https://www.opentable.com.mx/r/alinna-restaurante-ciudad-de-mexico" target="_blank" rel="noopener noreferrer">OpenTable</a>
+            <a href="tel:+525598368905">Tel. 55 9836 8905</a>
+            <a href="https://wa.me/525531144443" target="_blank" rel="noopener noreferrer">WhatsApp 55 3114 4443</a>
+            <a href="https://www.instagram.com/alinna.rest/" target="_blank" rel="noopener noreferrer">Instagram @alinna.rest</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© Alinna Restaurante · Vermont 29, Col. Nápoles, CDMX</span>
+        <span>4.9★ Google · 4.7★ OpenTable</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
